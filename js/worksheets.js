@@ -115,7 +115,7 @@
     w._shuffled = null;
     var qhtml = renderWsQuestions(w);
     var copy = '<section class="ws-copy">' + wsHeader(w) + wsFields() + qhtml +
-      '<p class="muted" style="margin-top:8px;font-weight:700">إعداد: أ. بروج م. شعيب · ثانوية سلوى — نظام المسارات</p></section>';
+      '<p class="muted" style="margin-top:8px;font-weight:700">إعداد: أ. بروج م. شعيب — مديرة المدرسة: أ. شريفة الصقر · ثانوية سلوى — نظام المسارات</p></section>';
     root.innerHTML = '<p class="crumb no-print"><a href="#home">الرئيسية</a> · <a href="#worksheets">أوراق العمل</a> · ' + esc(w.title) + "</p>" +
       '<div class="btn-row no-print"><button type="button" class="btn terra" id="printBtn">طباعة نسختين في صفحة A4</button>' +
       '<a class="btn ghost" href="#worksheets">كل الأوراق</a></div>' +
@@ -125,7 +125,7 @@
     /* second copy for print: clone without interactive state */
     var c2 = $("#wsCopy2", root);
     c2.innerHTML = wsHeader(w) + wsFields() + qhtml +
-      '<p class="muted" style="margin-top:8px;font-weight:700">إعداد: أ. بروج م. شعيب · ثانوية سلوى — نظام المسارات</p>';
+      '<p class="muted" style="margin-top:8px;font-weight:700">إعداد: أ. بروج م. شعيب — مديرة المدرسة: أ. شريفة الصقر · ثانوية سلوى — نظام المسارات</p>';
     bindWs($("#wsRoot", root));
     $("#printBtn", root).addEventListener("click", function () { window.print(); });
   }

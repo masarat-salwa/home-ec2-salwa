@@ -1,6 +1,6 @@
 
 /* محاكاة مقرر الغذاء والتغذية — Canvas 2D (تعمل دون اتصال، بلا ملفات خارجية)
-   الاقتصاد المنزلي — الغذاء والتغذية · ثانوية سلوى — نظام المسارات · إعداد: أ. بروج م. شعيب */
+   الاقتصاد المنزلي — الغذاء والتغذية · ثانوية سلوى — نظام المسارات · إعداد: أ. بروج م. شعيب — مديرة المدرسة: أ. شريفة الصقر */
 (function () {
   "use strict";
   var TAU = Math.PI * 2;
@@ -5948,7 +5948,7 @@
         '<div class="ks-shade" id="ksShade" hidden></div>' +
         '<aside class="ks-panel" id="ksPanel" hidden aria-label="وصفات الكتاب"><div class="ks-ph"><b>وصفات الكتاب <small>(' + RECIPES.length + ' وصفة)</small></b><button type="button" class="ks-ico ks-x" id="ksPanelX" aria-label="إغلاق قائمة الوصفات">✕</button></div>' +
         '<p class="ks-pn">اختيار وصفة لبدء المحاكاة، مرتبة حسب صفحات الكتاب.</p><div class="ks-rlist">' + list + "</div></aside></div>" +
-      '<div class="ks-foot"><span>ثانوية سلوى — نظام المسارات</span><b>إعداد: أ. بروج م. شعيب</b></div>' +
+      '<div class="ks-foot"><span>ثانوية سلوى — نظام المسارات</span><b>إعداد: أ. بروج م. شعيب — مديرة المدرسة: أ. شريفة الصقر<span class="credit-supervision" hidden></span></b></div>' +
     "</div>";
   }
   function openPanel(open) {
