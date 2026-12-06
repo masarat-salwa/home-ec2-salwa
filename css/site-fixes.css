@@ -56,3 +56,16 @@
 .ev-tip.safenote b { color: #1E6B58; }
 .ev-tip.safenote b::before { content: "🛡️ "; }
 .safety-note { background: #EAF5F1; border-inline-start: 4px solid #2F7D6B; padding: 6px 10px; border-radius: 10px; }
+
+/* اسم القسم فوق اسم المقرر في الترويسة */
+.brand-text .brand-dept {
+  display: block;
+  font-family: 'Changa', 'Tajawal', sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--green);
+  line-height: 1.25;
+}
+@media (max-width: 480px) {
+  .brand-text .brand-dept { font-size: 12px; }
+}
